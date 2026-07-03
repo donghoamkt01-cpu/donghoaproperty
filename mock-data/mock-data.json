@@ -1,0 +1,450 @@
+[
+  {
+    "slug": "home",
+    "sections": [
+      {
+        "_key": "heroBanner",
+        "_type": "heroBanner",
+        "title": "TẬP ĐOÀN PHÁT TRIỂN VÀ PHÂN PHỐI BẤT ĐỘNG SẢN CHUYÊN NGHIỆP",
+        "description": "Những dự án hàng đầu được phân phối bởi nhà cung cấp uy tín nhất thị trường. Chúng tôi mang đến cơ hội đầu tư bất động sản với giá gốc và hỗ trợ toàn diện.",
+        "background": "/images/hero-banner.webp",
+        "buttonText": "XEM DỰ ÁN",
+        "buttonText2": "KHÁM PHÁ DỊCH VỤ"
+      },
+      {
+        "_key": "aboutUs",
+        "_type": "aboutUs",
+        "title": "Về chúng tôi",
+        "subTitle": "<span class='text-primary'>Đông Hòa</span> property là nhà phân phối bất động sản hàng đầu",
+        "description": "Với hơn hai mươi năm kinh nghiệm, <span class='font-bold'>Đông Hòa</span> đã xây dựng danh tiếng vững chắc trong lĩnh vực phân phối dự án và tư vấn đầu tư. Đội ngũ chuyên gia của chúng tôi gồm hàng trăm nhân viên tận tâm, sẵn sàng hỗ trợ bạn từ bước đầu tiên.",
+        "background": "/images/about-us.webp",
+        "items": [
+          "/images/webflow.webp",
+          "/images/relume.webp",
+          "/images/webflow.webp",
+          "/images/relume.webp"
+        ]
+      },
+      {
+        "_key": "advantage",
+        "_type": "advantage",
+        "subTitle": "Lợi thế",
+        "title": "Năm đặc quyền riêng có",
+        "description": "Giao dịch bất động sản tại Đông Hòa có gì khác biệt",
+        "items": [
+          {
+            "title": "Giỏ hàng sớm nhất thị trường",
+            "description": "Truy cập dự án trước công bố rộng rãi"
+          },
+          {
+            "title": "Giá gốc từ chủ đầu tư",
+            "description": "Không qua trung gian, tiết kiệm chi phí"
+          },
+          {
+            "title": "Thẩm định pháp lý toàn diện",
+            "description": "Bảo vệ quyền lợi từ hợp đồng đến sổ đỏí"
+          },
+          {
+            "title": "Hỗ trợ vay vốn linh hoạt",
+            "description": "Kết nối ngân hàng, duyệt hồ sơ nhanh"
+          },
+          {
+            "title": "Hậu mãi chuyên nghiệp lâu dài",
+            "description": "Theo sát dự án, hỗ trợ bàn giao"
+          }
+        ]
+      },
+      {
+        "_key": "category",
+        "_type": "category",
+        "subTitle": "Danh mục",
+        "title": "Giỏ hàng đa dạng",
+        "description": "Từ căn hộ đến biệt thự, tất cả đều có",
+        "items": [
+          {
+            "title": "Căn hộ cao cấp",
+            "description": "Vị trí trung tâm, tiện ích đầy đủ",
+            "categories": ["Đang mở bán", "Căn hộ", "Cao cấp"]
+          },
+          {
+            "title": "Nhà phố thương mại",
+            "description": "Kinh doanh và ở được, sinh lợi cao",
+            "categories": ["Đang booking", "Nhà phố", "Thương mại"]
+          },
+          {
+            "title": "Biệt thự nghỉ dưỡng",
+            "description": "Thiên đường riêng tư, giá trị bền vững",
+            "categories": ["Đang mở bán", "Biệt thự", "Nghỉ dưỡng"]
+          }
+        ]
+      },
+      {
+        "_key": "market_sell",
+        "_type": "market",
+        "subTitle": "Thị trường",
+        "title": "Dự án đang bán",
+        "description": "Kiến thức và dữ liệu để bạn quyết định đúng",
+        "items": [
+          {
+            "title": "LA TIÊN VILLA",
+            "description": "Tọa lạc trên vị trí bán đảo hiếm có với thế đất “lưng tựa núi tiên, mặt nghênh vịnh Ngọc”, La Tiên Villa Nha Trang gồm có 668 căn biệt thự cao cấp.",
+            "categories": ["villa", "Latien"],
+            "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+          },
+          {
+            "title": "VINHOMES PEAR BAY",
+            "description": "Vinhomes Pearl Bay có tổng diện tích vào khoảng 34ha, tổng vốn đầu tư: 7.453 tỷ đồng khi hoàn thiện sẽ là nơi an cư sinh sống của khoảng 2.720 người.",
+            "categories": ["shophouse", "Boutique", "Pearbay"],
+            "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+          },
+          {
+            "title": "Lusso Saigon",
+            "description": "Lusso Saigon là tòa tháp mới nhất thuộc tổng thể dự án La Pura do Phát Đạt phát triển trong phân khúc căn hộ hạng sang tại TP.HCM. Được vận hành và quản lý bởi WorldHotels",
+            "categories": ["La Pura", "Lusso"],
+            "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+          }
+        ]
+      },
+      {
+        "_key": "cta",
+        "_type": "cta",
+        "title": "Nhận bảng giá nội bộ",
+        "description": "Đăng ký ngay để có quyền truy cập giỏ hàng sớm và nhận những ưu đãi độc quyền từ Đông Hòa.",
+        "buttonText": "KHÁM PHÁ DỊCH VỤ",
+        "buttonText2": "XEM DỰ ÁN"
+      },
+      {
+        "_key": "market_knowledge",
+        "_type": "market",
+        "subTitle": "Thị trường",
+        "title": "Cập nhật thị trường",
+        "description": "Kiến thức và dữ liệu để bạn quyết định đúng",
+        "items": [
+          {
+            "title": "Cách chọn dự án phù hợp với mục tiêu",
+            "description": "Hướng dẫn từng bước để tìm bất động sản tối ưu",
+            "categories": ["Chiến lược", "Đông Hòa"],
+            "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+          },
+          {
+            "title": "Giá bất động sản sẽ đi về đâu",
+            "description": "Dự báo thị trường dựa trên dữ liệu thực tế hiện tại",
+            "categories": ["Phân tích", "Tháng 1 2024"],
+            "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+          },
+          {
+            "title": "Những điều cần biết về hợp đồng mua bán",
+            "description": "Bảo vệ quyền lợi của bạn từ ký kết đến hoàn tất",
+            "categories": ["Pháp lý", "6 phút đọc"],
+            "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+          }
+        ]
+      },
+
+      {
+        "_key": "service",
+        "_type": "service",
+        "subTitle": "Dịch vụ",
+        "title": "Ba lĩnh vực cốt lõi",
+        "description": "Chung tôi phục vụ toàn chuỗi giá trị",
+        "items": [
+          {
+            "title": "Phân phối",
+            "description": "Phân phối dự án hàng đầu",
+            "subDescription": "Kết nối chủ đầu tư và nhà đầu tư"
+          },
+          {
+            "title": "Tư vấn đầu tư",
+            "description": "Tư vấn đầu tư",
+            "subDescription": "Phân tích thị trường, lựa chọn tối ưu"
+          },
+          {
+            "title": "Toàn diện",
+            "description": "Quản lý tài sản",
+            "subDescription": "Chăm sóc bất động sản, tối đa lợi nhuận"
+          }
+        ]
+      },
+
+      {
+        "_key": "testimonial",
+        "_type": "testimonial",
+        "title": "Khách hàng nói gì về <span class='text-primary'><br />Đông Hoà</span> property",
+
+        "description": "Những lời chứng thực từ nhà đầu tư",
+        "items": [
+          {
+            "quote": "Đông Hòa giúp tôi tìm được dự án phù hợp với ngân sách và mục tiêu đầu tư.",
+            "authorName": "Trần Minh Hải",
+            "authorTitle": "Nhà đầu tư, Hà Nội",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "quote": "Pháp lý minh bạch, tư vấn nhiệt tình. Tôi rất yên tâm khi giao dịch qua hệ thống của Đông Hòa Property.",
+            "authorName": "Nguyễn Thị Lan",
+            "authorTitle": "Khách hàng cá nhân, TP.HCM",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "quote": "Tiến độ dự án luôn được cập nhật liên tục. Đội ngũ hỗ trợ thủ tục vay vốn rất nhanh chóng và linh hoạt.",
+            "authorName": "Lê Văn Tuấn",
+            "authorTitle": "Kinh doanh tự do, Đà Nẵng",
+            "logoSrc": "/images/webflow.webp"
+          }
+        ]
+      },
+
+      {
+        "_key": "partner",
+        "_type": "partner",
+        "title": "Đối tác của chúng tôi",
+        "items": [
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          }
+        ]
+      },
+
+      {
+        "_key": "faq",
+        "_type": "faq",
+        "title": "Câu hỏi",
+        "description": "Những thắc mắc thường gặp khi đầu tư bất động sản cùng Đông Hòa",
+        "footerTitle": "Còn thắc mắc khác?",
+        "footerDescription": "Liên hệ với chúng tôi để được tư vấn chi tiết",
+        "items": [
+          {
+            "question": "Tôi có thể vay được không?",
+            "answer": "Đông Hòa kết nối bạn với các ngân hàng hàng đầu để duyệt hồ sơ nhanh chóng. Chúng tôi hỗ trợ toàn bộ quy trình từ chuẩn bị tài liệu đến ký kết hợp đồng vay. Với mạng lưới rộng, khả năng phê duyệt của bạn sẽ cao hơn."
+          },
+          {
+            "question": "Giá gốc có thực sự rẻ hơn?",
+            "answer": "Giá gốc từ chủ đầu tư có nghĩa là bạn không trả thêm chi phí trung gian. Đông Hòa là đơn vị phân phối chính thức, nên bạn mua trực tiếp với giá tốt nhất. Sự chênh lệch có thể lên đến hàng trăm triệu đồng tùy theo dự án."
+          },
+          {
+            "question": "Pháp lý được kiểm tra kỹ không?",
+            "answer": "Đội ngũ pháp lý của chúng tôi thẩm định từng hợp đồng, từ ký kết đến bàn giao sổ đỏ. Bạn sẽ nhận được báo cáo chi tiết về tình trạng pháp lý của dự án. Quyền lợi của bạn được bảo vệ ở mọi bước."
+          },
+          {
+            "question": "Sau khi mua thì sao?",
+            "answer": "Hậu mãi của Đông Hòa không kết thúc khi bạn ký hợp đồng. Chúng tôi theo sát tiến độ xây dựng, cập nhật định kỳ và hỗ trợ bàn giao. Bạn luôn có người để tư vấn về các vấn đề liên quan đến tài sản của mình."
+          },
+          {
+            "question": "Có thể truy cập giỏ hàng sớm không?",
+            "answer": "Khách hàng của Đông Hòa được quyền truy cập dự án trước khi công bố rộng rãi. Điều này cho bạn cơ hội chọn vị trí tốt nhất với giá sớm nhất. Đăng ký ngay để không bỏ lỡ những cơ hội này."
+          }
+        ]
+      },
+      {
+        "_key": "contact",
+        "_type": "contact",
+        "title": "Gặp chúng tôi",
+        "subTitle": "Liên hệ",
+        "description": "Sẵn sàng trả lời mọi câu hỏi của bạn",
+        "email": "info@donghoa.vn",
+        "phone": "02838225555",
+        "address": "Tầng 5, 123 Nguyễn Huệ, Quận 1, TP Hồ Chí Minh"
+      }
+    ]
+  },
+  {
+    "slug": "about-us",
+    "sections": [
+      {
+        "_key": "banner",
+        "_type": "banner",
+        "title": "About Us",
+        "background": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "_key": "aboutUs",
+        "_type": "aboutUs",
+        "title": "Về chúng tôi",
+        "subTitle": "<span class='text-primary'>Đông Hòa</span> property là nhà phân phối bất động sản hàng đầu",
+        "description": "Với hơn hai mươi năm kinh nghiệm, <span class='font-bold'>Đông Hòa</span> đã xây dựng danh tiếng vững chắc trong lĩnh vực phân phối dự án và tư vấn đầu tư. Đội ngũ chuyên gia của chúng tôi gồm hàng trăm nhân viên tận tâm, sẵn sàng hỗ trợ bạn từ bước đầu tiên.",
+        "background": "/images/about-us.webp",
+        "items": [
+          "/images/webflow.webp",
+          "/images/relume.webp",
+          "/images/webflow.webp",
+          "/images/relume.webp"
+        ]
+      },
+      {
+        "_key": "mission",
+        "_type": "mission",
+        "title": "Giá trị cốt lõi",
+        "subTitle": "Sứ mệnh",
+        "description": "Định hình tương lai bằng tâm thế dẫn đầu và trách nhiệm với cộng đồng",
+
+        "items": [
+          {
+            "title": "Tầm nhìn",
+            "description": "Trở thành tập đoàn bất động sản đa dạng ngành biểu tượng dẫn đầu trong việc kiến tạo những tiêu chuẩn sống mới tại Việt Nam và vươn tầm khu vực",
+            "icon": "visibility"
+          },
+          {
+            "title": "Sứ mệnh",
+            "description": "Mang đến những sản phẩm bấy động snar hoàn hảo về thiết kế, bền bỉ về chất lượng và gia tăng giá trị đầu tư cho khách hàng",
+            "icon": "flag"
+          },
+          {
+            "title": "Giá trị cốt lõi",
+            "description": "Chân thành - Chuyên nghiệp - Sáng tạo là kim chỉ nam trong mọi hoạt động của chúng tôi để đạt tới sự hoàn mỹ",
+            "icon": "diamond"
+          }
+        ]
+      },
+      {
+        "_key": "exparts",
+        "_type": "exparts",
+        "title": "Ban lãnh đạo tâm huyết",
+        "subTitle": "Con người",
+        "description": "Đội ngũ lãnh đạo của Đông Hòa là những chuyên gia hàng đầu trong lĩnh vực bất động sản với nhiều năm kinh nghiệm và tâm huyết",
+        "items": [
+          {
+            "name": "Nguyễn Văn A",
+            "position": "Chủ tịch hội đồng quản trị",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAWKAHoZXuuiDHaZpqU3NCnj8OWg6N1DImBpO_y6tuhruWt4-pJXq77VZU7j61w12Vj3NfhfHgH6n_q1PFb3_5gjm76155KeT-2BrN8Ux6f0Dr0oRYD-QJeGG1TzdzPrKl2IzpWJIXoN4-vSeCHeg3Ac4d7pb2icQMhiaKFCNZeb0Oj5hNY4WcmuFzvwTKv0tuYE5Tu9ApLa5Wm90umoR-ejNLzVBMk6TRRskFaqhmx2q3a626lh6vjiyxiK3gwa52VQ-yuBsnaz806"
+          },
+          {
+            "name": "Nguyễn Văn B",
+            "position": "Phó chủ tịch hội đồng quản trị",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAWKAHoZXuuiDHaZpqU3NCnj8OWg6N1DImBpO_y6tuhruWt4-pJXq77VZU7j61w12Vj3NfhfHgH6n_q1PFb3_5gjm76155KeT-2BrN8Ux6f0Dr0oRYD-QJeGG1TzdzPrKl2IzpWJIXoN4-vSeCHeg3Ac4d7pb2icQMhiaKFCNZeb0Oj5hNY4WcmuFzvwTKv0tuYE5Tu9ApLa5Wm90umoR-ejNLzVBMk6TRRskFaqhmx2q3a626lh6vjiyxiK3gwa52VQ-yuBsnaz806"
+          },
+          {
+            "name": "Nguyễn Văn C",
+            "position": "Phó chủ tịch hội đồng quản trị",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAWKAHoZXuuiDHaZpqU3NCnj8OWg6N1DImBpO_y6tuhruWt4-pJXq77VZU7j61w12Vj3NfhfHgH6n_q1PFb3_5gjm76155KeT-2BrN8Ux6f0Dr0oRYD-QJeGG1TzdzPrKl2IzpWJIXoN4-vSeCHeg3Ac4d7pb2icQMhiaKFCNZeb0Oj5hNY4WcmuFzvwTKv0tuYE5Tu9ApLa5Wm90umoR-ejNLzVBMk6TRRskFaqhmx2q3a626lh6vjiyxiK3gwa52VQ-yuBsnaz806"
+          },
+          {
+            "name": "Nguyễn Văn D",
+            "position": "Phó chủ tịch hội đồng quản trị",
+            "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAWKAHoZXuuiDHaZpqU3NCnj8OWg6N1DImBpO_y6tuhruWt4-pJXq77VZU7j61w12Vj3NfhfHgH6n_q1PFb3_5gjm76155KeT-2BrN8Ux6f0Dr0oRYD-QJeGG1TzdzPrKl2IzpWJIXoN4-vSeCHeg3Ac4d7pb2icQMhiaKFCNZeb0Oj5hNY4WcmuFzvwTKv0tuYE5Tu9ApLa5Wm90umoR-ejNLzVBMk6TRRskFaqhmx2q3a626lh6vjiyxiK3gwa52VQ-yuBsnaz806"
+          }
+        ]
+      },
+      {
+        "_key": "partner",
+        "_type": "partner",
+        "title": "Đối tác chiến lược",
+        "items": [
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          },
+          {
+            "name": "Vinhomes",
+            "logoSrc": "/images/webflow.webp"
+          },
+          {
+            "name": "Novaland",
+            "logoSrc": "/images/relume.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "contact",
+    "sections": [
+      {
+        "_key": "banner",
+        "_type": "banner",
+        "title": "Liên hệ",
+        "background": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "_key": "contact",
+        "_type": "contact",
+        "title": "Gặp chúng tôi",
+        "subTitle": "Liên hệ",
+        "description": "Sẵn sàng trả lời mọi câu hỏi của bạn",
+        "email": "donghoaproperty@gmail.com",
+        "phone": "02838225555",
+        "address": "Tầng 5, 123 Nguyễn Huệ, Quận 1, TP Hồ Chí Minh"
+      }
+    ]
+  }
+]

@@ -1,0 +1,225 @@
+{
+  "metaTitle": "Lusso Saigon Lapura ⭐️ Chính Sách & Giá Bán Mới 2026",
+  "metaDescription": "Lusso Saigon - Tháp căn hộ thương hiệu (Branded Residences) đẳng cấp thuộc La Pura, vận hành bởi WorldHotels, thương hiệu QL khách sạn hàng đầu thế giới.",
+  "icon": "/images/lusso-saigon/icon.png",
+  "header": {
+    "logo": "/images/lusso-saigon/logo.webp",
+    "links": [
+      { "label": "Trang Chủ", "href": "/lusso-saigon#" },
+      { "label": "Tổng Quan", "href": "/lusso-saigon#tong-quan" },
+      { "label": "Vị Trí", "href": "/lusso-saigon#vi-tri" },
+      { "label": "Tiện Ích", "href": "/lusso-saigon#tien-ich" },
+      { "label": "Liên Hệ", "href": "/lusso-saigon#lien-he" }
+    ]
+  },
+
+  "hero": {
+    "title": "Lusso Saigon",
+    "description": "Tháp căn hộ thương hiệu (Branded Residences) đẳng cấp thuộc La Pura, vận hành bởi WorldHotels, thương hiệu QL khách sạn hàng đầu thế giới.",
+    "image": "/images/lusso-saigon/hero-banner.webp"
+  },
+
+  "projectInfo": {
+    "id": "tong-quan",
+    "title": "<span class=\"text-accent\">LUSSO SÀI GÒN</span><br />TÂM ĐIỂM ĐẦU TƯ THỊNH VƯỢNG",
+    "description": "Lusso là tổ hợp căn hộ và tiện ích cao cấp được quy hoạch đồng bộ trên quỹ đất [Diện tích] ha. Với triết lý lấy con người làm trung tâm, dự án sở hữu hệ sinh thái 'All-in-one' tiêu chuẩn quốc tế bao gồm: trung tâm thương mại, bể bơi vô cực, công viên xanh và hệ thống an ninh đa lớp",
+    "items": [
+      {
+        "title": "TỔNG DIỆN TÍCH: 1HA",
+        "description": "Quỹ đất vàng hiếm có, quy hoạch đồng bộ",
+        "icon": "/images/lusso-saigon/dien-tich.webp"
+      },
+      {
+        "title": "2 BLOCK CAO 39 TẦNG",
+        "description": "Tầm nhìn panaroma toàn cảnh thành phố",
+        "icon": "/images/lusso-saigon/quy-mo.webp"
+      },
+      {
+        "title": "TẦNG HẦM RỘNG RÃI",
+        "description": "Giải quyết vấn đề đỗ xe, tiện lợi cho cư dân",
+        "icon": "/images/lusso-saigon/tang-ham.webp"
+      },
+      {
+        "title": "5 TẦNG TRUNG TÂM THƯƠNG MẠI & DỊCH VỤ",
+        "description": "Hệ sinh thái All in One cao cấp",
+        "icon": "/images/lusso-saigon/thuong-mai.webp"
+      }
+    ]
+  },
+
+  "utilities": {
+    "id": "tien-ich",
+    "title": "<span class='text-accent-soft'>TIỆN ÍCH</span> <br/> CHUẨN SỐNG &quot;LUXURY &quot;TẠI GIA",
+    "description": "<p class='mb-4 text-white leading-relaxed'><strong class='text-accent-soft'>Lusso Saigon</strong> sở hữu hệ thống tiện ích nội khu được quy hoạch bài bản, đáp ứng trọn vẹn nhu cầu của mọi thế hệ cư dân:</p><ul class='space-y-4'><li> <span class='text-accent-soft font-semibold'>🛍️ Mua sắm & Giải trí:</span>&nbsp;<span class='text-white'>5 tầng khối đế thương mại quy tụ các nhãn hàng quốc tế và rạp chiếu phim hiện đại.</span></li><li><span class='text-accent-soft font-semibold'>💪 Sức khỏe & Tái tạo:</span>&nbsp;<span class='text-white'>Hệ thống Gym & Yoga chuyên nghiệp, khu Spa cao cấp.</span></li><li><span class='text-accent-soft font-semibold'>🌿 Thư giãn:</span>&nbsp;<span class='text-white'>Hồ bơi tràn bờ tầng cao, công viên cảnh quan nội khu xanh mát.</span></li><li><span class='text-accent-soft font-semibold'>🔒 An ninh tuyệt đối:</span>&nbsp;<span class='text-white'>Hệ thống an ninh 4 lớp, camera 24/7 và 3 tầng hầm đỗ xe rộng rãi, đảm bảo sự an tâm tuyệt đối cho gia đình bạn.</span></li></ul>",
+    "items": [
+      {
+        "image": "/images/lusso-saigon/tien-ich-1.webp",
+        "alt": "Mặt tiền xanh 300M, dài nhất đại lộ đông bắc TP.HCM"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-ich-2.webp",
+        "alt": "Trung tâm thương mại 20.000M2, vô vàn trải nghiệm"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-ich-3.webp",
+        "alt": "Quảng trường trả thơ 2.000M2, tự do vui đùa"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-ich-4.webp",
+        "alt": "Dự án có 10 hồ bơi Sky Pool đa phong cách"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-ich-5.webp",
+        "alt": "Sân bóng rổ và Pickleball"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-ich-6.webp",
+        "alt": "Sân chơi trẻ em đa dạng mọi độ tuổi"
+      }
+    ]
+  },
+  "houseDemo": {
+    "id": "nha-mau",
+    "title": "NHÀ MẪU & THIẾT KẾ",
+    "description": "<p><strong class='text-accent-soft'>LUSSO SAIGON</strong> được phát triển với sự đầu tư đồng bộ từ thiết kế kiến trúc, quy hoạch tiện ích đến tiêu chuẩn bàn giao. Mỗi căn hộ đều được chăm chút kỹ lưỡng, tối ưu công năng sử dụng, tận dụng tối đa ánh sáng và thông gió tự nhiên, mang đến không gian sống sang trọng, tinh tế nhưng vẫn gần gũi và thoải mái.</p><p class='text-white'><span class='text-accent-soft inline font-semibold mt-4'>Nội thất phòng khách: </span>Không gian phòng khách được thiết kế hài hòa giữa thẩm mỹ và công năng, sử dụng các vật liệu cao cấp, bền bỉ theo thời gian. Từng chi tiết như sofa, kệ tủ, hệ kính ban công… đều được lựa chọn từ các thương hiệu uy tín, góp phần tạo nên tổng thể hiện đại và đẳng cấp.</p><p class='text-white'><span class='text-accent-soft inline font-semibold mt-4'>Nội thất phòng ngủ: </span>Phòng ngủ mang đến không gian riêng tư, ấm cúng và thư giãn, được trang bị nội thất hiện đại, thân thiện với người sử dụng. Tất cả được lựa chọn theo tiêu chuẩn cao cấp, hướng đến trải nghiệm nghỉ dưỡng tương đương khách sạn 5 sao.</p>",
+    "images": [
+      {
+        "image": "/images/lusso-saigon/nha-mau-1.webp",
+        "alt": "Lusso Saigon - Phòng ăn trung tâm"
+      },
+      {
+        "image": "/images/lusso-saigon/nha-mau-2.webp",
+        "alt": "Lusso Saigon - Phòng ngủ Master"
+      },
+      {
+        "image": "/images/lusso-saigon/nha-mau-3.webp",
+        "alt": "Lusso Saigon - Không gian rộng rãi"
+      },
+      {
+        "image": "/images/lusso-saigon/nha-mau-4.webp",
+        "alt": "Lusso Saigon - Phòng tắm sang trọng"
+      }
+    ]
+  },
+
+  "floorPlan": {
+    "id": "mat-bang",
+    "title": "<span class='text-accent-soft'>MẶT BẰNG</span> LUSSO SAIGON",
+    "description": "Mặt bằng dự án Lusso Saigon được quy hoạch tổng thể bài bản, khoa học, đảm bảo sự hài hòa, dự án 2 tòa tháp biểu tượng với tổng cộng 1.136 căn hộ, LUSSO SAIGON được đầu tư bài bản từ thiết kế kiến trúc, quy hoạch tiện ích đến tiêu chuẩn bàn giao.",
+    "items": [
+      {
+        "image": "/images/lusso-saigon/mat-bang-tong-the.webp",
+        "alt": "Lusso Saigon - Mặt bằng tổng thể"
+      },
+      {
+        "image": "/images/lusso-saigon/mat-bang-tang-mai.webp",
+        "alt": "Lusso Saigon - Mặt bằng tầng mái"
+      },
+      {
+        "image": "/images/lusso-saigon/mat-bang-tang-7-10.webp",
+        "alt": "Lusso Saigon - Mặt bằng tầng 7-10"
+      },
+      {
+        "image": "/images/lusso-saigon/mat-bang-tang-14-18.webp",
+        "alt": "Lusso Saigon - Mặt bằng tầng 14-18"
+      },
+      {
+        "image": "/images/lusso-saigon/mat-bang-tang-20.webp",
+        "alt": "Lusso Saigon - Mặt bằng tầng 20"
+      }
+    ]
+  },
+  "contact": {
+    "id": "lien-he",
+    "title": "LIÊN HỆ",
+    "description": "Để lại thông tin để được tư vấn chi tiết về Lusso Saigon và nhận ưu đãi mới nhất.",
+    "address": "Tầng 5, 123 Nguyễn Huệ, Quận 1, TP Hồ Chí Minh",
+    "phone": "0233888225555",
+    "email": "info@donghoa.vn"
+  },
+
+  "social": {
+    "zalo": "https://zalo.me/0355555555",
+    "phone": "0355555555"
+  },
+
+  "singleImage": {
+    "image": "/images/lusso-saigon/lussosaigon.webp"
+  },
+
+  "position": {
+    "id": "vi-tri",
+    "title": "VỊ TRÍ CHIẾN LƯỢC",
+    "description": "Tọa lạc tại tâm điểm giao thoa giữa các trục đại lộ huyết mạch, Lusso Saigon sở hữu vị thế độc bản kết nối trực tiếp đến mọi khu vực trọng điểm của thành phố trong tích tắc.",
+    "details": [
+      {
+        "title": "01 Phút",
+        "description": "Ngay mặt tiền đường Quốc Lộ 13"
+      },
+      {
+        "title": "05 Phút",
+        "description": "Aeon Mall, Lotte Mart, VSIP1"
+      },
+      {
+        "title": "15 Phút",
+        "description": "Ngã tư Hàng Xanh"
+      },
+      {
+        "title": "30 Phút",
+        "description": "Đến Sân Bay Tân Sơn Nhất"
+      }
+    ]
+  },
+  "progress": {
+    "title": "TIẾN ĐỘ DỰ ÁN",
+    "description": "Cập nhật tiến độ xây dựng mới nhất của dự án Lusso Saigon",
+    "items": [
+      {
+        "image": "/images/lusso-saigon/tien-do-1.webp",
+        "alt": "Lusso Saigon - Tiến độ dự án"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-do-2.webp",
+        "alt": "Lusso Saigon - Tiến độ dự án"
+      },
+      {
+        "image": "/images/lusso-saigon/tien-do-3.webp",
+        "alt": "Lusso Saigon - Tiến độ dự án"
+      }
+    ]
+  },
+  "housePlan": {
+    "title": "CĂN HỘ ĐIỂN HÌNH",
+    "description": "Thiết kế mặt bằng Lusso Saigon theo các bộ sưu tập giới hạn, quy hoạch chọn lọc với số lượng hữu hạn, đề cao giá trị độc bản và tiềm năng tăng trưởng, hướng đến khách hàng tinh hoa và nhà đầu tư dài hạn.",
+    "items": [
+      {
+        "image": "/images/lusso-saigon/can-ho-1.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      },
+      {
+        "image": "/images/lusso-saigon/can-ho-2.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      },
+      {
+        "image": "/images/lusso-saigon/can-ho-3.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      },
+      {
+        "image": "/images/lusso-saigon/can-ho-4.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      },
+      {
+        "image": "/images/lusso-saigon/can-ho-5.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      },
+      {
+        "image": "/images/lusso-saigon/can-ho-6.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      },
+      {
+        "image": "/images/lusso-saigon/can-ho-7.webp",
+        "alt": "Lusso Saigon - Căn hộ điển hình"
+      }
+    ]
+  }
+}

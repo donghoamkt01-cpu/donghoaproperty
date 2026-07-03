@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Tất cả bài viết",
+    "slug": "all"
+  },
+  {
+    "title": "Tin thị trường",
+    "slug": "tin-thi-truong"
+  },
+  {
+    "title": "Tin dự án",
+    "slug": "tin-du-an"
+  },
+  {
+    "title": "Tư vấn đầu tư",
+    "slug": "tu-van-dau-tu"
+  }
+]

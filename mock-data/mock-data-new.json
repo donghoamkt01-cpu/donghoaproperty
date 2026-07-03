@@ -1,0 +1,228 @@
+{
+  "hero": {
+    "title": {
+      "line1": "Đông Hoà Property",
+      "line2": "Kiến tạo giá trị – Nâng tầm chuẩn sống"
+    },
+    "description": "Đồng hành cùng bạn trên hành trình sở hữu bất động sản chất lượng, pháp lý minh bạch và tiềm năng sinh lời bền vững.",
+    "buttons": {
+      "outline": "KHÁM PHÁ DỰ ÁN",
+      "container": "NHẬN TƯ VẤN NGAY"
+    }
+  },
+  "corePillars": {
+    "title": "Giỏ hàng đa dạng",
+    "description": "Từ căn hộ đến biệt thự, tất cả đều có",
+    "buttons": {
+      "viewDivision": "VIEW DIVISION"
+    },
+    "items": [
+      {
+        "id": "residential",
+        "title": "Căn hộ",
+        "icon": "building2",
+        "landBank": "2.5M SQM",
+        "description": "Luxury apartments, villas, and mixed-use developments redefining urban living standards.",
+        "image": "https://dongtayland.vn/wp-content/uploads/2025/11/Cover-3.jpg"
+      },
+      {
+        "id": "commercial",
+        "title": "Nhà phố",
+        "icon": "building",
+        "landBank": "1.8M SQM",
+        "description": "Grade-A office towers and retail complexes driving business excellence across major cities.",
+        "image": "https://dongtayland.vn/wp-content/smush-webp/2021/10/Biet-thu-Coral-Hawaii-Meyhomes-Capital-Phu-Quoc.jpg.webp"
+      },
+      {
+        "id": "industrial",
+        "title": "Biệt thự",
+        "icon": "factory",
+        "landBank": "3.2M SQM",
+        "description": "State-of-the-art logistics parks and manufacturing facilities powering economic growth.",
+        "image": "https://dongtayland.vn/wp-content/smush-webp/2022/06/Sunneva-Island-Da-Nang.jpg.webp"
+      },
+      {
+        "id": "hospitality",
+        "title": "Luxury Villa",
+        "icon": "hotel",
+        "landBank": "850K SQM",
+        "description": "5-star resorts and business hotels delivering world-class hospitality experiences.",
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80"
+      }
+    ]
+  },
+  "projectPortfolio": {
+    "title": "Dự án đang mở bán",
+    "stats": "Giỏ hàng lớn top đầu thị trường.",
+    "projects": [
+      {
+        "id": 1,
+        "name": "Green Skyline",
+        "location": "Phạm Văn Đồng, HCM",
+        "sqm": "1,32ha",
+        "investment": "$850M",
+        "status": "TBS Land",
+        "legalStatus": "Căn hộ, shophouse",
+        "region": "Central",
+        "image": "https://dongtayland.vn/wp-content/uploads/2025/11/Cover-3.jpg",
+        "span": 2
+      },
+
+      {
+        "id": 2,
+        "name": "Golden Vista",
+        "location": "North District",
+        "sqm": "98,500 SQM",
+        "investment": "$520M",
+        "status": "Completed",
+        "legalStatus": "Pink Book",
+        "region": "North",
+        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80",
+        "span": 1
+      },
+      {
+        "id": 3,
+        "name": "Sovereign Heights",
+        "location": "South Peninsula",
+        "sqm": "212,000 SQM",
+        "investment": "$1.2B",
+        "status": "Under Construction",
+        "legalStatus": "HĐMB",
+        "region": "South",
+        "image": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&q=80",
+        "span": 1
+      },
+      {
+        "id": 4,
+        "name": "Meridian Plaza",
+        "location": "Eastern Gateway",
+        "sqm": "67,800 SQM",
+        "investment": "$390M",
+        "status": "Completed",
+        "legalStatus": "Pink Book",
+        "region": "Central",
+        "image": "https://images.unsplash.com/photo-1565008576549-57569a49371d?w=600&q=80",
+        "span": 1
+      },
+      {
+        "id": 5,
+        "name": "Azure Residences",
+        "location": "Coastal District",
+        "sqm": "189,000 SQM",
+        "investment": "$920M",
+        "status": "Under Construction",
+        "legalStatus": "HĐMB",
+        "region": "South",
+        "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80",
+        "span": 2
+      },
+      {
+        "id": 6,
+        "name": "Empire Logistics Hub",
+        "location": "North Industrial Zone",
+        "sqm": "325,000 SQM",
+        "investment": "$680M",
+        "status": "Completed",
+        "legalStatus": "Pink Book",
+        "region": "North",
+        "image": "https://images.unsplash.com/photo-1577495508048-b635879837f1?w=600&q=80",
+        "span": 1
+      }
+    ]
+  },
+  "inverstorRelations": {
+    "title": "Investor Relations",
+    "description": "Transparent financial reporting and sustained growth trajectory for institutional investors.",
+    "liveStock": {
+      "indicator": "PRESTIGE CORP | NYSE: PSTG",
+      "price": 125.4,
+      "changePercent": 8.2,
+
+      "marketCap": {
+        "title": "Market Cap",
+        "value": "$12.5B"
+      },
+
+      "dividendYield": {
+        "title": "Dividend Yield",
+        "value": "2.1%"
+      },
+
+      "peRatio": {
+        "title": "P/E Ratio",
+        "value": "18.5"
+      },
+
+      "eps": {
+        "title": "EPS",
+        "value": "$6.78"
+      },
+      "data": [
+        { "month": "Jan", "price": 142 },
+        { "month": "Feb", "price": 156 },
+        { "month": "Mar", "price": 148 },
+        { "month": "Apr", "price": 165 },
+        { "month": "May", "price": 178 },
+        { "month": "Jun", "price": 192 }
+      ]
+    }
+  },
+
+  "mediaCenter": {
+    "title": "Media Center",
+    "description": "Latest news and press releases from Prestige Corporation.",
+    "tabs": ["All", "Posts", "Press Releases", "Media Kit"],
+    "articles": [
+      {
+        "id": 1,
+        "type": "Press Release",
+        "title": "Prestige Corp Announces $1.2B Sovereign Heights Development",
+        "date": "April 1, 2026",
+        "excerpt": "Landmark mixed-use development to redefine South Peninsula skyline with 212,000 SQM of premium real estate.",
+        "image": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=800&q=80",
+        "featured": true
+      },
+      {
+        "id": 2,
+        "type": "Market Analysis",
+        "title": "Q1 2026 Real Estate Market Outlook: Urban Premium Segment",
+        "date": "March 28, 2026",
+        "excerpt": "Comprehensive analysis of metropolitan real estate trends, institutional investment flows, and demand forecasts.",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+        "featured": false
+      },
+      {
+        "id": 3,
+        "type": "Corporate Posts",
+        "title": "Board Approves $680M Empire Logistics Hub Expansion",
+        "date": "March 15, 2026",
+        "excerpt": "Strategic investment in industrial infrastructure to capture growing e-commerce and supply chain demand.",
+        "image": "https://images.unsplash.com/photo-1577495508048-b635879837f1?w=600&q=80",
+        "featured": false
+      },
+      {
+        "id": 4,
+        "type": "Industry Insights",
+        "title": "The Future of Sustainable Real Estate Development",
+        "date": "March 10, 2026",
+        "excerpt": "Thought leadership on green building practices, ESG integration, and long-term value creation.",
+        "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+        "featured": false
+      },
+      {
+        "id": 5,
+        "type": "Press Release",
+        "title": "Prestige Corp Stock Hits Record High on Strong Q4 Results",
+        "date": "February 28, 2026",
+        "excerpt": "Share price reaches $192.45, marking 34% YoY growth as company delivers exceptional financial performance.",
+        "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=80",
+        "featured": false
+      }
+    ],
+    "cta": {
+      "title": "Market Insights",
+      "description": "Download our latest market analysis reports for in-depth insights and trends.",
+      "buttonText": "SUBSCRIBE NOW"
+    }
+  }
+}

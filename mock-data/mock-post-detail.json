@@ -1,0 +1,365 @@
+{
+  "title": "Thị trường bất động sản TP.HCM năm 2026 có gì đáng chú ý?",
+  "description": "",
+  "slug": "thi-truong-bat-dong-san-tp-hcm-nam-2026-co-gi-dang-chu-y",
+  "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+  "date": "19.06.2024",
+  "content": [
+    {
+      "_type": "block",
+      "_key": "p-1",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "p1-1",
+          "text": "Trong năm 2026, thị trường bất động sản tại TP.HCM đang có dấu hiệu ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "p1-2",
+          "text": "phục hồi mạnh mẽ",
+          "marks": ["strong"]
+        },
+        {
+          "_type": "span",
+          "_key": "p1-3",
+          "text": " sau giai đoạn trầm lắng kéo dài. Các nhà đầu tư đang quay trở lại với tâm lý ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "p1-4",
+          "text": "thận trọng",
+          "marks": ["em"]
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "image",
+      "_key": "img-1",
+      "asset": {
+        "_ref": "image-realestate-123-1200x800-jpg",
+        "_type": "reference"
+      },
+      "alt": "Toàn cảnh bất động sản TP.HCM"
+    },
+    {
+      "_type": "block",
+      "_key": "empty-2",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "empty-span",
+          "text": "",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "h2-1",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "h2-1-span",
+          "text": "1. Nguồn cung căn hộ tăng trở lại",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "p-2",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "p2-1",
+          "text": "Theo báo cáo từ ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "p2-2",
+          "text": "CBRE Việt Nam",
+          "marks": ["link-cbre"]
+        },
+        {
+          "_type": "span",
+          "_key": "p2-3",
+          "text": ", nguồn cung căn hộ mới đã tăng đáng kể so với năm trước.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "link-cbre",
+          "_type": "link",
+          "href": "https://www.cbrevietnam.com"
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "quote-1",
+      "style": "blockquote",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "quote-1-span",
+          "text": "Thị trường đang bước vào chu kỳ tăng trưởng mới nhưng sẽ chọn lọc hơn.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "empty-3",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "empty-span",
+          "text": "",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "h2-2",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "h2-2-span",
+          "text": "2. Các yếu tố ảnh hưởng đến giá bất động sản",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "list-1",
+      "listItem": "bullet",
+      "level": 1,
+      "children": [
+        {
+          "_type": "span",
+          "_key": "list-1-span",
+          "text": "Lãi suất ngân hàng",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "list-2",
+      "listItem": "bullet",
+      "level": 1,
+      "children": [
+        {
+          "_type": "span",
+          "_key": "list-2-span",
+          "text": "Chính sách pháp lý",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "list-3",
+      "listItem": "bullet",
+      "level": 1,
+      "children": [
+        {
+          "_type": "span",
+          "_key": "list-3-span",
+          "text": "Hạ tầng giao thông",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "p-3",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "p3-1",
+          "text": "Ngoài ra, các dự án lớn như ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "p3-2",
+          "text": "Vành đai 3",
+          "marks": ["strong"]
+        },
+        {
+          "_type": "span",
+          "_key": "p3-3",
+          "text": " đang góp phần thúc đẩy giá trị bất động sản khu vực vùng ven.",
+          "marks": []
+        }
+      ],
+      "markDefs": []
+    },
+    {
+      "_type": "block",
+      "_key": "empty-1",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "empty-span",
+          "text": "",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "h2-3",
+      "style": "h2",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "h2-3-span",
+          "text": "3. Lời khuyên cho nhà đầu tư",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "list-num-1",
+      "listItem": "number",
+      "level": 1,
+      "children": [
+        {
+          "_type": "span",
+          "_key": "list-num-1-span",
+          "text": "Nghiên cứu kỹ pháp lý dự án",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "list-num-2",
+      "listItem": "number",
+      "level": 1,
+      "children": [
+        {
+          "_type": "span",
+          "_key": "list-num-2-span",
+          "text": "Chọn chủ đầu tư uy tín",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "list-num-3",
+      "listItem": "number",
+      "level": 1,
+      "children": [
+        {
+          "_type": "span",
+          "_key": "list-num-3-span",
+          "text": "Không sử dụng đòn bẩy tài chính quá cao",
+          "marks": ["strong"]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "p-4",
+      "style": "normal",
+      "children": [
+        {
+          "_type": "span",
+          "_key": "p4-1",
+          "text": "Bạn có thể tham khảo thêm thông tin tại ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "p4-2",
+          "text": "các trang bất động sản uy tín",
+          "marks": ["link-real"]
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "link-real",
+          "_type": "link",
+          "href": "https://batdongsan.com.vn"
+        }
+      ]
+    }
+  ],
+  "relatedPost": [
+    {
+      "id": "1",
+      "category": "Tin dự án",
+      "date": "19.06.2024",
+      "title": "Khai trương căn hộ mẫu dự án Horizon Sky - Đỉnh cao căn hộ hạng sang",
+      "description": "Sự kiện thu hút hơn 500 khách tham quan với những phản hồi tích cực về thiết kế nội thất và tầm nhìn panorama đắt giá...",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/1"
+    },
+    {
+      "id": "2",
+      "category": "Tư vấn đầu tư",
+      "date": "15.06.2024",
+      "title": "Giải mã sức hút của bất động sản ven đô: Điểm đến mới của dòng tiền",
+      "description": "Khi hạ tầng giao thông ngày càng hoàn thiện, các dự án ven đô với không gian sống xanh đang trở thành thỏi nam châm thu hút nhà đầu tư...",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/2"
+    },
+    {
+      "id": "3",
+      "category": "Tin thị trường",
+      "date": "12.06.2024",
+      "title": "Báo cáo thị trường bất động sản quý I năm 2024: Sự trở lại mạnh mẽ",
+      "description": "Số lượng giao dịch tăng trưởng ấn tượng ở phân khúc căn hộ và đất nền, báo hiệu một năm bùng nổ của thị trường...",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/3"
+    },
+    {
+      "id": "4",
+      "category": "Tin dự án",
+      "date": "10.06.2024",
+      "title": "Lễ cất nóc tòa tháp trung tâm dự án Diamond Heights",
+      "description": "Đúng tiến độ cam kết, Diamond Heights đã hoàn thành phần thô của tháp biểu tượng, chuẩn bị bước vào giai đoạn hoàn thiện...",
+      "image": "https://images.unsplash.com/photo-1541888086925-920a0b23b0dc?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/4"
+    },
+    {
+      "id": "5",
+      "category": "Tư vấn đầu tư",
+      "date": "08.06.2024",
+      "title": "Pháp lý bất động sản: Những lưu ý quan trọng cho nhà đầu tư mới",
+      "description": "Tìm hiểu các loại giấy tờ pháp lý cần thiết và quy trình kiểm tra dự án để đảm bảo an toàn cho dòng vốn đầu tư của bạn...",
+      "image": "https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/5"
+    },
+    {
+      "id": "6",
+      "category": "Tin dự án",
+      "date": "05.06.2024",
+      "title": "Ra mắt bộ sưu tập biệt thự giới hạn Forest Edge Villas",
+      "description": "Chỉ 12 căn biệt thự đơn lập ẩn mình giữa tán rừng nguyên sinh, mang đến không gian sống riêng tư tuyệt đối cho chủ nhân...",
+      "image": "https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/6"
+    }
+  ]
+}

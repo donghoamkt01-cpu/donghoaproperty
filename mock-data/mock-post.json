@@ -1,0 +1,60 @@
+{
+  "totalPage": 10,
+  "page": 1,
+  "data": [
+    {
+      "id": "1",
+      "category": "Tin dự án",
+      "date": "19.06.2024",
+      "title": "Khai trương căn hộ mẫu dự án Horizon Sky - Đỉnh cao căn hộ hạng sang",
+      "excerpt": "Sự kiện thu hút hơn 500 khách tham quan với những phản hồi tích cực về thiết kế nội thất và tầm nhìn panorama đắt giá...",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/1"
+    },
+    {
+      "id": "2",
+      "category": "Tư vấn đầu tư",
+      "date": "15.06.2024",
+      "title": "Giải mã sức hút của bất động sản ven đô: Điểm đến mới của dòng tiền",
+      "excerpt": "Khi hạ tầng giao thông ngày càng hoàn thiện, các dự án ven đô với không gian sống xanh đang trở thành thỏi nam châm thu hút nhà đầu tư...",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/2"
+    },
+    {
+      "id": "3",
+      "category": "Tin thị trường",
+      "date": "12.06.2024",
+      "title": "Báo cáo thị trường bất động sản quý I năm 2024: Sự trở lại mạnh mẽ",
+      "excerpt": "Số lượng giao dịch tăng trưởng ấn tượng ở phân khúc căn hộ và đất nền, báo hiệu một năm bùng nổ của thị trường...",
+      "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/3"
+    },
+    {
+      "id": "4",
+      "category": "Tin dự án",
+      "date": "10.06.2024",
+      "title": "Lễ cất nóc tòa tháp trung tâm dự án Diamond Heights",
+      "excerpt": "Đúng tiến độ cam kết, Diamond Heights đã hoàn thành phần thô của tháp biểu tượng, chuẩn bị bước vào giai đoạn hoàn thiện...",
+      "image": "https://images.unsplash.com/photo-1541888086925-920a0b23b0dc?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/4"
+    },
+    {
+      "id": "5",
+      "category": "Tư vấn đầu tư",
+      "date": "08.06.2024",
+      "title": "Pháp lý bất động sản: Những lưu ý quan trọng cho nhà đầu tư mới",
+      "excerpt": "Tìm hiểu các loại giấy tờ pháp lý cần thiết và quy trình kiểm tra dự án để đảm bảo an toàn cho dòng vốn đầu tư của bạn...",
+      "image": "https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/5"
+    },
+    {
+      "id": "6",
+      "category": "Tin dự án",
+      "date": "05.06.2024",
+      "title": "Ra mắt bộ sưu tập biệt thự giới hạn Forest Edge Villas",
+      "excerpt": "Chỉ 12 căn biệt thự đơn lập ẩn mình giữa tán rừng nguyên sinh, mang đến không gian sống riêng tư tuyệt đối cho chủ nhân...",
+      "image": "https://images.unsplash.com/photo-1464146072230-91cabc968266?auto=format&fit=crop&w=800&q=80",
+      "link": "/news/6"
+    }
+  ]
+}

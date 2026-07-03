@@ -1,0 +1,44 @@
+{
+  "headerLogo": "/images/logo.webp",
+  "headerLinks": [
+    {
+      "href": "/",
+      "label": "Trang chủ"
+    },
+    {
+      "href": "/projects",
+      "label": "Dự án"
+    },
+    {
+      "href": "/news",
+      "label": "Tin tức"
+    },
+
+    {
+      "href": "/about-us",
+      "label": "Về chúng tôi"
+    }
+  ],
+
+  "footer": {
+    "about": {
+      "title": "Về Đông Hoà",
+      "links": [
+        { "label": "Về chúng tôi", "href": "/about" },
+        { "label": "Dự án", "href": "/projects" },
+        { "label": "Tin tức", "href": "/news" },
+        { "label": "Liên hệ", "href": "/contact" },
+        { "label": "Tư vấn", "href": "/contact" }
+      ]
+    },
+    "service": {
+      "title": "Dịch vụ",
+      "links": [
+        { "label": "Phân phối", "href": "/distribution" },
+        { "label": "Tư vấn", "href": "/contact" },
+        { "label": "Dự án", "href": "/projects" },
+        { "label": "Tin tức", "href": "/news" }
+      ]
+    }
+  }
+}

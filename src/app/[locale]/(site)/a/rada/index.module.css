@@ -1,0 +1,1827 @@
+.latien {
+  width: 100%;
+  height: 925.688rem;
+  position: relative;
+  background-color: #f9f5f1;
+  overflow: hidden;
+  text-align: center;
+  font-size: 1rem;
+  color: #bc4623;
+  font-family: Inter;
+}
+.bgTexture {
+  position: absolute;
+  top: 50.813rem;
+  left: 0rem;
+  width: 90rem;
+  height: 72rem;
+  flex-shrink: 0;
+}
+.textureIcon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 90rem;
+  height: 72rem;
+  object-fit: cover;
+}
+.pattern1Icon {
+  position: absolute;
+  top: calc(50% - 4991.5px);
+  left: 0rem;
+  width: 90rem;
+  height: 50.625rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.images {
+  position: absolute;
+  top: 166.813rem;
+  left: 8.5rem;
+  width: 73.125rem;
+  height: 16rem;
+  flex-shrink: 0;
+}
+.a41Icon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 20px;
+  width: 23.688rem;
+  height: 15.813rem;
+  object-fit: cover;
+}
+.a61Icon {
+  position: absolute;
+  top: 0.188rem;
+  left: 49.438rem;
+  border-radius: 20px;
+  width: 23.688rem;
+  height: 15.813rem;
+  object-fit: cover;
+}
+.a51Icon {
+  position: absolute;
+  top: 0rem;
+  left: 24.688rem;
+  border-radius: 20px;
+  width: 23.75rem;
+  height: 15.813rem;
+  object-fit: cover;
+}
+.header {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 90rem;
+  height: 5.063rem;
+  flex-shrink: 0;
+  color: #9c5900;
+  font-family: "UTM Bebas";
+}
+.headerChild {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  background-color: #fff;
+  width: 90rem;
+  height: 5.063rem;
+}
+.logoLaTienVilla1Scaled1Icon {
+  position: absolute;
+  top: 0.063rem;
+  left: 8.438rem;
+  width: 4.938rem;
+  height: 4.938rem;
+  object-fit: cover;
+}
+.tngQuan {
+  position: absolute;
+  top: 1.875rem;
+  left: calc(50% + 30px);
+  color: #545454;
+}
+.tinCh {
+  position: absolute;
+  top: calc(50% - 10.5px);
+  left: calc(50% + 176px);
+}
+.vTr {
+  position: absolute;
+  top: calc(50% - 10.5px);
+  left: calc(50% + 116px);
+}
+.bnGiao {
+  position: absolute;
+  top: calc(50% - 10.5px);
+  left: calc(50% + 249px);
+}
+.snPhm {
+  position: absolute;
+  top: calc(50% - 10.5px);
+  left: calc(50% + 326px);
+}
+.chnhSch {
+  position: absolute;
+  top: calc(50% - 10.5px);
+  left: calc(50% + 408px);
+}
+.hnhNh {
+  position: absolute;
+  top: calc(50% - 10.5px);
+  left: calc(50% + 498px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 5.438rem;
+}
+.hero {
+  position: absolute;
+  top: 5.063rem;
+  left: 0rem;
+  width: 90rem;
+  height: 46.063rem;
+  flex-shrink: 0;
+}
+.image3Icon {
+  position: absolute;
+  top: 0.001rem;
+  left: 0rem;
+  width: 90rem;
+  height: 45.75rem;
+  object-fit: cover;
+}
+.heroChild {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  background: linear-gradient(0deg, #f9f5f1, rgba(82, 218, 255, 0.2) 74.04%);
+  width: 90rem;
+  height: 46.063rem;
+}
+.sectionGiiThiu {
+  position: absolute;
+  top: 53rem;
+  left: 8.438rem;
+  width: 73.125rem;
+  height: 24.813rem;
+  flex-shrink: 0;
+  text-align: justify;
+  color: #861a06;
+}
+.giiThiu {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 32rem;
+  height: 24.813rem;
+}
+.laTinVillaContainer {
+  position: absolute;
+  top: 8.75rem;
+  left: 0.063rem;
+  display: flex;
+  align-items: center;
+  width: 31.938rem;
+}
+.laTinVillaContainer2 {
+  width: 100%;
+}
+.laTinVilla {
+  font-weight: 500;
+}
+.khuBitTh {
+  color: #9c5900;
+}
+.bitTh1TrtContainer {
+  position: absolute;
+  top: 14.5rem;
+  left: 0rem;
+  display: flex;
+  align-items: center;
+  width: 32rem;
+  height: 6.75rem;
+  color: #545454;
+}
+.span {
+  color: #851906;
+}
+.trt2Lu {
+  font-weight: 500;
+  color: #851906;
+}
+.quyHoch {
+  color: #545454;
+}
+.logoLaTienVilla1Scaled1Icon2 {
+  position: absolute;
+  top: 0rem;
+  left: 12.313rem;
+  width: 7.5rem;
+  height: 7.5rem;
+  object-fit: cover;
+}
+.linHCTVnNgay {
+  position: absolute;
+  top: calc(50% + 161.5px);
+  left: calc(50% - 255px);
+  border-radius: 10px;
+  background: linear-gradient(90deg, #bc4623, #703524);
+  width: 20.5rem;
+  height: 2.313rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  box-sizing: border-box;
+  gap: 0.625rem;
+  text-align: left;
+  color: #fff;
+}
+.linH {
+  position: relative;
+  font-weight: 500;
+}
+.keyboardArrowUpIcon {
+  height: 1rem;
+  width: 1rem;
+  position: relative;
+  object-fit: contain;
+}
+.a101Wrapper {
+  position: absolute;
+  top: calc(50% - 160.5px);
+  left: calc(50% + 8px);
+  border-radius: 16px;
+  border: 2px solid #545454;
+  box-sizing: border-box;
+  width: 36.063rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.312rem;
+}
+.a101Icon {
+  height: 21.563rem;
+  flex: 1;
+  position: relative;
+  border-radius: 12px;
+  max-width: 100%;
+  overflow: hidden;
+  width: 100%;
+  object-fit: cover;
+}
+.sectionTngDN {
+  position: absolute;
+  top: 84.438rem;
+  left: 8.5rem;
+  width: 73.063rem;
+  height: 80.375rem;
+  flex-shrink: 0;
+  font-size: 3.75rem;
+}
+.sectionTngDNChild {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  box-shadow: 0px 4px 10px 4px rgba(84, 84, 84, 0.2);
+  border-radius: 80px 80px 205px 205px;
+  background-color: #d9d9d9;
+  width: 73.063rem;
+  height: 80.375rem;
+}
+.freepik276815101Icon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 80px 0px 0px 80px;
+  width: 73.063rem;
+  height: 52.188rem;
+  object-fit: contain;
+}
+.a21112 {
+  position: absolute;
+  top: 39.25rem;
+  left: 0rem;
+  width: 73.063rem;
+  height: 41.125rem;
+  object-fit: cover;
+}
+.sectionTngDNItem {
+  position: absolute;
+  top: 11.875rem;
+  left: 26.5rem;
+  max-height: 100%;
+  width: 19.969rem;
+}
+.tngQuanD {
+  position: absolute;
+  top: calc(50% - 563px);
+  left: calc(50% - 307.5px);
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  background: linear-gradient(180deg, #851906, #bc4623 51.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38.438rem;
+  height: 4.688rem;
+}
+.groupParent {
+  position: absolute;
+  top: 14.125rem;
+  left: 6.125rem;
+  width: 60.75rem;
+  height: 22.125rem;
+  font-size: 1rem;
+}
+.tnDNParent {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 23.563rem;
+  height: 21.938rem;
+}
+.tnDN {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 20.375rem;
+  height: 4.063rem;
+}
+.laTien360x421Icon {
+  position: absolute;
+  top: 1.688rem;
+  left: 0rem;
+  width: 20.375rem;
+  height: 2.375rem;
+  object-fit: cover;
+}
+.chUTCngTyCPhnVe {
+  position: absolute;
+  top: 11.125rem;
+  left: 0rem;
+  width: 20.375rem;
+  height: 4.25rem;
+}
+.kdiHolding335x421Icon {
+  position: absolute;
+  top: 1.688rem;
+  left: 0rem;
+  width: 20.375rem;
+  height: 2.563rem;
+  object-fit: cover;
+}
+.chUTContainer {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+}
+.ngPhtTrin {
+  position: absolute;
+  top: 16.875rem;
+  left: 0rem;
+  width: 20.375rem;
+  height: 5.063rem;
+}
+.logoMasterise1Icon {
+  position: absolute;
+  top: 1.688rem;
+  left: 0rem;
+  width: 20.375rem;
+  height: 3.375rem;
+  object-fit: cover;
+}
+.vTr2 {
+  position: absolute;
+  top: 5.563rem;
+  left: 0rem;
+  width: 23.563rem;
+  height: 4.063rem;
+}
+.trnPhNi {
+  position: absolute;
+  top: 1.688rem;
+  left: 0rem;
+  font-weight: 500;
+  color: #545454;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  width: 23.563rem;
+}
+.sLngParent {
+  position: absolute;
+  top: 0.625rem;
+  left: 40.313rem;
+  width: 20.438rem;
+  height: 21.5rem;
+}
+.sLng {
+  position: absolute;
+  top: 10.5rem;
+  left: 0rem;
+}
+.dKinNhn {
+  position: absolute;
+  top: 16.25rem;
+  left: 0rem;
+}
+.loiHnhKinTrc {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 13.375rem;
+  height: 2.875rem;
+}
+.villaNLp {
+  position: absolute;
+  top: 1.688rem;
+  left: 0rem;
+  font-weight: 500;
+  color: #545454;
+  text-align: left;
+}
+.cn {
+  position: absolute;
+  top: 11.75rem;
+  left: 0rem;
+  text-align: left;
+  font-size: 2.75rem;
+  color: #851906;
+  font-family: "UTM Helve";
+}
+.cn2 {
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: Inter;
+  color: #000;
+}
+.dngSnPhm {
+  position: absolute;
+  top: 4.938rem;
+  left: 0rem;
+  width: 20.438rem;
+  height: 4.063rem;
+}
+.b {
+  position: absolute;
+  top: 17.625rem;
+  left: 0rem;
+  font-size: 2.75rem;
+  font-family: "UTM Helve";
+  color: #851906;
+  text-align: left;
+}
+.sectionNgKThngTin {
+  position: absolute;
+  height: 1.5%;
+  width: 78.33%;
+  top: 19.96%;
+  right: 10.83%;
+  bottom: 78.54%;
+  left: 10.83%;
+  flex-shrink: 0;
+  color: #f9f5f1;
+}
+.button {
+  position: absolute;
+  height: 16.67%;
+  width: 100%;
+  top: 60.36%;
+  right: 0%;
+  bottom: 22.97%;
+  left: 0%;
+  text-align: left;
+  color: #fff;
+}
+.email {
+  position: absolute;
+  height: 97.3%;
+  width: 23.94%;
+  top: 0%;
+  right: 25.35%;
+  bottom: 2.7%;
+  left: 50.71%;
+  overflow: hidden;
+}
+.rectangle {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0%;
+  right: 0%;
+  bottom: 0%;
+  left: 0%;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  box-sizing: border-box;
+  opacity: 0.2;
+  mix-blend-mode: normal;
+}
+.yourEmail {
+  position: absolute;
+  top: calc(50% - 12px);
+  left: 1.5rem;
+  line-height: 1.625rem;
+  font-weight: 500;
+}
+.hVTn {
+  position: absolute;
+  top: calc(50% - 18.5px);
+  left: 0rem;
+  width: 16.875rem;
+  height: 2.25rem;
+  overflow: hidden;
+}
+.sInThoi {
+  position: absolute;
+  height: 97.3%;
+  width: 23.94%;
+  top: 0%;
+  right: 50.71%;
+  bottom: 2.7%;
+  left: 25.35%;
+  overflow: hidden;
+}
+.ngKTVn {
+  position: absolute;
+  top: calc(50% - 18.5px);
+  left: calc(50% + 294px);
+  border-radius: 10px;
+  background-color: #545454;
+  width: 16.875rem;
+  height: 2.313rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  box-sizing: border-box;
+  gap: 0.625rem;
+}
+.ngKT {
+  position: relative;
+  line-height: 1.625rem;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+.keyboardArrowUpIcon2 {
+  height: 1rem;
+  width: 1rem;
+  position: relative;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.logoWhite2Icon {
+  position: absolute;
+  top: 0rem;
+  left: 32rem;
+  width: 6.563rem;
+  height: 3.938rem;
+  object-fit: cover;
+}
+.liThngTin {
+  position: absolute;
+  top: 5.938rem;
+  left: 7.375rem;
+}
+.hotLine {
+  position: absolute;
+  top: 12.688rem;
+  left: 29.125rem;
+}
+.sectionVTrHiT {
+  position: absolute;
+  top: 201.5rem;
+  left: 0rem;
+  width: 90rem;
+  height: 65.813rem;
+  flex-shrink: 0;
+}
+.watercolorIllustrationLandscIcon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 90rem;
+  height: 65.813rem;
+  object-fit: cover;
+}
+.text {
+  position: absolute;
+  top: 13.301rem;
+  left: 8.438rem;
+  width: 29.75rem;
+  height: 14.181rem;
+  text-align: justify;
+  color: #545454;
+}
+.thTPeninsula {
+  position: absolute;
+  top: 1.192rem;
+  left: 3.313rem;
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  width: 26.438rem;
+  height: 12.988rem;
+}
+.div {
+  position: absolute;
+  height: calc(100% - 111.5px);
+  top: 0rem;
+  left: 0rem;
+  font-size: 6rem;
+  font-family: "Bebas Neue";
+  color: #bc4623;
+  display: flex;
+  align-items: center;
+  width: 2.063rem;
+}
+.quaTangTroiBanVoiKhiHauIcon {
+  position: absolute;
+  top: 13.301rem;
+  left: 41.188rem;
+  border-radius: 90px 26px 90px 26px;
+  width: 40.375rem;
+  height: 22.775rem;
+  object-fit: cover;
+}
+.image6Icon {
+  position: absolute;
+  top: 29.487rem;
+  left: 11.75rem;
+  width: 26.5rem;
+  height: 33.063rem;
+  object-fit: cover;
+}
+.text2 {
+  position: absolute;
+  top: 39.574rem;
+  left: 42.563rem;
+  width: 37.688rem;
+  height: 19.95rem;
+  text-align: left;
+}
+.baoQuanhBi {
+  position: absolute;
+  top: 0rem;
+  left: 0.375rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  width: 27.625rem;
+  height: 1.506rem;
+}
+.vaGn {
+  position: absolute;
+  top: 14.6rem;
+  left: 0.375rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  display: flex;
+  font-weight: 300;
+  color: #000;
+  align-items: center;
+  width: 37.313rem;
+  height: 1.938rem;
+}
+.buttonLinHCTV {
+  position: absolute;
+  top: calc(50% + 120.61px);
+  left: calc(50% - 295.5px);
+  border-radius: 10px;
+  background: linear-gradient(90deg, #bc4623, #703524);
+  width: 20.313rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  box-sizing: border-box;
+  gap: 0.625rem;
+  color: #fff;
+}
+.bnDuThuynContainer {
+  position: absolute;
+  top: 1.975rem;
+  left: 0rem;
+  color: #545454;
+  display: flex;
+  align-items: center;
+  width: 37.688rem;
+  height: 10.625rem;
+}
+.bnDuThuyn {
+  font-weight: 600;
+}
+.rngBin {
+  position: absolute;
+  top: 10.101rem;
+  left: 39.313rem;
+  letter-spacing: 0.03em;
+  display: flex;
+  font-weight: 600;
+  align-items: center;
+  justify-content: center;
+  width: 11.5rem;
+  height: 1.194rem;
+}
+.vTrHi {
+  position: absolute;
+  top: calc(50% - 470.29px);
+  left: calc(50% - 207px);
+  font-size: 3.75rem;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  background: linear-gradient(180deg, #851906, #bc4623 51.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25.938rem;
+  height: 4.581rem;
+}
+.sectionVTrHiTChild {
+  position: absolute;
+  top: 9.097rem;
+  left: 38.25rem;
+  max-height: 100%;
+  width: 13.625rem;
+}
+.sectionHTinChGiuGi {
+  position: absolute;
+  top: 267.313rem;
+  left: -0.125rem;
+  width: 90.125rem;
+  height: 170.813rem;
+  flex-shrink: 0;
+  text-align: left;
+  color: #851906;
+}
+.background {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 90.125rem;
+  height: 170.813rem;
+}
+.watercolorIllustrationLandscIcon2 {
+  position: absolute;
+  top: 65.813rem;
+  left: 0rem;
+  width: 90rem;
+  height: 65.813rem;
+  object-fit: cover;
+}
+.watercolorIllustrationLandscIcon3 {
+  position: absolute;
+  top: 0rem;
+  left: 0.125rem;
+  width: 90rem;
+  height: 65.813rem;
+  object-fit: cover;
+}
+.pattern2Icon {
+  position: absolute;
+  top: 131.625rem;
+  left: 0.125rem;
+  width: 90rem;
+  height: 39.188rem;
+  object-fit: cover;
+}
+.icon {
+  position: absolute;
+  top: 23.125rem;
+  left: 0.125rem;
+  width: 90rem;
+  height: 95.5rem;
+  object-fit: cover;
+}
+.sectionHTinCh {
+  position: absolute;
+  top: 3.5rem;
+  left: 8.563rem;
+  width: 73.125rem;
+  height: 57.188rem;
+  text-align: justify;
+  color: #545454;
+}
+.laTinLContainer {
+  position: absolute;
+  top: 0.563rem;
+  left: 34.5rem;
+  display: flex;
+  align-items: center;
+  width: 37.313rem;
+  height: 10.625rem;
+}
+.hTinCh {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 25.75rem;
+  height: 11.75rem;
+  text-align: center;
+  color: #bc4623;
+}
+.nghThut {
+  position: absolute;
+  top: 10.563rem;
+  left: 0rem;
+  letter-spacing: 0.03em;
+  display: flex;
+  font-weight: 600;
+  align-items: center;
+  justify-content: center;
+  width: 19.981rem;
+  height: 1.188rem;
+}
+.hTinCh2 {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  font-size: 3.75rem;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  background: linear-gradient(180deg, #851906, #bc4623 51.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  width: 25.75rem;
+  height: 9.063rem;
+}
+.hTinChChild {
+  position: absolute;
+  top: 9.563rem;
+  left: 0rem;
+  max-height: 100%;
+  width: 13.525rem;
+}
+.imageIcon {
+  position: absolute;
+  top: 14.75rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 73.125rem;
+  height: 42.438rem;
+  object-fit: cover;
+}
+.hSinhThi {
+  position: absolute;
+  top: calc(50% - 33.5px);
+  left: calc(50% - 584px);
+  width: 44.563rem;
+  height: 19.563rem;
+}
+.buttonHSinhThi {
+  position: absolute;
+  top: calc(50% - 156.5px);
+  left: calc(50% - 354.5px);
+  border-radius: 10px;
+  border: 2px solid #bc4623;
+  box-sizing: border-box;
+  width: 23.813rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+}
+.a191Icon {
+  position: absolute;
+  top: 3.938rem;
+  left: 23.75rem;
+  border-radius: 12px;
+  width: 20.813rem;
+  height: 15.625rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang361Icon {
+  position: absolute;
+  top: 3.938rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 22.75rem;
+  height: 15.563rem;
+  object-fit: cover;
+}
+.tinCh2 {
+  position: absolute;
+  top: calc(50% - 33.5px);
+  left: calc(50% + 145px);
+  width: 27.563rem;
+  height: 19.563rem;
+}
+.buttonChuiTinCh {
+  position: absolute;
+  top: calc(50% - 156.5px);
+  left: calc(50% - 209.54px);
+  border-radius: 10px;
+  border: 2px solid #bc4623;
+  box-sizing: border-box;
+  width: 23.813rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+}
+.chuiTinCh {
+  position: relative;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+.laTienVillaNhaTrang381Icon {
+  position: absolute;
+  top: 3.938rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 27.563rem;
+  height: 15.625rem;
+  object-fit: cover;
+}
+.khngGian {
+  position: absolute;
+  top: calc(50% - 371.5px);
+  left: calc(50% - 584px);
+  width: 73.125rem;
+  height: 19.625rem;
+}
+.khngGian2 {
+  position: absolute;
+  top: calc(50% - 157px);
+  left: calc(50% - 241.04px);
+  border-radius: 10px;
+  border: 2px solid #bc4623;
+  box-sizing: border-box;
+  width: 23.813rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+}
+.khngGian3 {
+  position: relative;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.sectionKhngGian {
+  position: absolute;
+  top: 3.938rem;
+  left: 0rem;
+  width: 73.125rem;
+  height: 15.688rem;
+}
+.a111Parent {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 73.125rem;
+  height: 15.688rem;
+}
+.a111Icon {
+  position: absolute;
+  top: 0.013rem;
+  left: 52.225rem;
+  border-radius: 12px;
+  width: 20.9rem;
+  height: 15.675rem;
+  object-fit: cover;
+}
+.a121Icon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 20.913rem;
+  height: 15.681rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang291Icon {
+  position: absolute;
+  top: 0.003rem;
+  left: 22.448rem;
+  border-radius: 12px;
+  width: 28.294rem;
+  height: 15.681rem;
+  object-fit: cover;
+}
+.chuiTinCh2 {
+  position: absolute;
+  top: calc(50% + 303.5px);
+  left: calc(50% - 584px);
+  width: 73.125rem;
+  height: 62.688rem;
+}
+.buttonChuiTinCh2 {
+  position: absolute;
+  top: calc(50% - 501.5px);
+  left: calc(50% - 239.04px);
+  border-radius: 10px;
+  border: 2px solid #bc4623;
+  box-sizing: border-box;
+  width: 23.813rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+}
+.laTienVillaNhaTrang181Icon {
+  position: absolute;
+  top: 3.938rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 36.063rem;
+  height: 20.25rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang171Icon {
+  position: absolute;
+  top: 3.938rem;
+  left: 37.063rem;
+  border-radius: 12px;
+  width: 36.063rem;
+  height: 20.25rem;
+  object-fit: cover;
+}
+.a211Icon {
+  position: absolute;
+  top: 25.688rem;
+  left: 24.688rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 17.75rem;
+  object-fit: cover;
+}
+.a221Icon {
+  position: absolute;
+  top: 25.688rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 17.75rem;
+  object-fit: cover;
+}
+.a231Icon {
+  position: absolute;
+  top: 25.688rem;
+  left: 49.375rem;
+  border-radius: 12px;
+  width: 23.75rem;
+  height: 17.75rem;
+  object-fit: cover;
+}
+.a171Icon {
+  position: absolute;
+  top: 44.938rem;
+  left: 49.375rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 17.75rem;
+  object-fit: cover;
+}
+.a181Icon {
+  position: absolute;
+  top: 44.938rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 17.75rem;
+  object-fit: cover;
+}
+.a241Icon {
+  position: absolute;
+  top: 44.938rem;
+  left: 24.688rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 17.75rem;
+  object-fit: cover;
+}
+.sectionBnGiao {
+  position: absolute;
+  top: 438.125rem;
+  left: 0rem;
+  width: 90rem;
+  height: 180.375rem;
+  flex-shrink: 0;
+  text-align: left;
+  color: #f9f5f1;
+}
+.image {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 90rem;
+  height: 180.375rem;
+}
+.icon2 {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 89.813rem;
+  height: 95.294rem;
+  object-fit: contain;
+}
+.icon3 {
+  position: absolute;
+  top: 85.081rem;
+  left: 0.186rem;
+  width: 89.813rem;
+  height: 95.294rem;
+  object-fit: cover;
+}
+.content {
+  position: absolute;
+  top: 4.875rem;
+  left: 48.438rem;
+  width: 33.063rem;
+  height: 9.063rem;
+  text-align: justify;
+  color: #545454;
+}
+.conceptNiThtContainer {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  display: flex;
+  align-items: center;
+  width: 33.063rem;
+  height: 5.875rem;
+}
+.bnGiaoChun {
+  position: absolute;
+  top: 7.875rem;
+  left: 0rem;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+  color: #851906;
+  text-align: left;
+}
+.bnGiaoFullNiTht {
+  position: absolute;
+  top: 3.5rem;
+  left: 8.438rem;
+  width: 29.5rem;
+  height: 11.75rem;
+  color: #bc4623;
+}
+.modernWabiSabi2 {
+  position: absolute;
+  top: 10.563rem;
+  left: 0rem;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+.bnGiaoFull {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  font-size: 3.75rem;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  background: linear-gradient(180deg, #851906, #bc4623 51.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
+  width: 29.5rem;
+  height: 9.063rem;
+}
+.bnGiaoFullNiThtChild {
+  position: absolute;
+  top: 9.563rem;
+  left: 0rem;
+  max-height: 100%;
+  width: 13.3rem;
+}
+.villaNLpLaTinVilla {
+  position: absolute;
+  top: 18.25rem;
+  left: 8.5rem;
+  width: 73.063rem;
+  height: 66.125rem;
+  text-align: right;
+  font-size: 1.25rem;
+}
+.image2 {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 73.063rem;
+  height: 66.125rem;
+}
+.a321Icon {
+  position: absolute;
+  top: 28.75rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 35.875rem;
+  height: 17.938rem;
+  object-fit: cover;
+}
+.a341Icon {
+  position: absolute;
+  top: 48.188rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 35.875rem;
+  height: 17.938rem;
+  object-fit: cover;
+}
+.laTienVilla561Icon {
+  position: absolute;
+  top: 28.75rem;
+  left: 37.125rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 17.938rem;
+  object-fit: cover;
+}
+.a331Icon {
+  position: absolute;
+  top: 48.188rem;
+  left: 37.125rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 17.938rem;
+  object-fit: cover;
+}
+.a271Icon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 108px 8px 192px 20px;
+  width: 54.5rem;
+  height: 27.25rem;
+  object-fit: cover;
+}
+.villaNLp2 {
+  position: absolute;
+  top: 9.188rem;
+  left: 55.75rem;
+  width: 17.25rem;
+  height: 5.125rem;
+}
+.villaNLpChild {
+  position: absolute;
+  top: 0rem;
+  left: 17.25rem;
+  border-radius: 12px 0px 0px 12px;
+  background: linear-gradient(90.09deg, #545454 0.96%, rgba(115, 115, 115, 0) 95.83%);
+  width: 17.25rem;
+  height: 5.125rem;
+  transform: rotate(180deg);
+  transform-origin: 0 0;
+}
+.villaNLp3 {
+  position: absolute;
+  top: 1.063rem;
+  left: 6.313rem;
+  font-weight: 600;
+  text-shadow: 0px 0px 4px 27px #545454;
+}
+.nhnTVnNgay {
+  position: absolute;
+  top: calc(50% - 276px);
+  left: calc(50% + 307.5px);
+  border-radius: 10px;
+  background: linear-gradient(90deg, #bc4623, #703524);
+  width: 17.25rem;
+  height: 2.313rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  box-sizing: border-box;
+  gap: 0.625rem;
+  text-align: left;
+  font-size: 1rem;
+  color: #fff;
+}
+.villaSongLpLaTinVilla {
+  position: absolute;
+  top: 87.375rem;
+  left: 8.375rem;
+  width: 73.188rem;
+  height: 93rem;
+  font-size: 1.25rem;
+}
+.villaSongLpLaTinVilla2 {
+  position: absolute;
+  top: 9.063rem;
+  left: 0.063rem;
+  width: 17.25rem;
+  height: 8.938rem;
+}
+.villaSongLpLaTinVilla3 {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 17.25rem;
+  height: 5.125rem;
+}
+.villaSongLpLaTinVillaChild {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 12px 0px 0px 12px;
+  background: linear-gradient(90.09deg, #545454 0.96%, rgba(115, 115, 115, 0) 95.83%);
+  width: 17.25rem;
+  height: 5.125rem;
+}
+.villaSongLp {
+  position: absolute;
+  top: 1.063rem;
+  left: 2.75rem;
+  font-weight: 600;
+  text-shadow: 0px 0px 4px 27px #545454;
+}
+.nhnTVnNgay2 {
+  position: absolute;
+  top: calc(50% + 34.5px);
+  left: calc(50% - 138px);
+  border-radius: 10px;
+  background: linear-gradient(90deg, #bc4623, #703524);
+  width: 17.25rem;
+  height: 2.313rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  box-sizing: border-box;
+  gap: 0.625rem;
+  font-size: 1rem;
+  color: #fff;
+}
+.image3 {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 73.188rem;
+  height: 93rem;
+}
+.laTienVillaNhaTrang341Icon {
+  position: absolute;
+  top: 0rem;
+  left: 18.625rem;
+  border-radius: 192px 8px 108px 20px;
+  width: 54.563rem;
+  height: 27.063rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang4611Icon {
+  position: absolute;
+  top: 28.563rem;
+  left: 0.063rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 20.313rem;
+  object-fit: cover;
+}
+.laTienVilla521Icon {
+  position: absolute;
+  top: 28.563rem;
+  left: 37.25rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 20.313rem;
+  object-fit: cover;
+}
+.duAnLaTienVillaNhaTrangIcon {
+  position: absolute;
+  top: 50.375rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 36rem;
+  height: 20.313rem;
+  object-fit: cover;
+}
+.duAnLaTienVillaNhaTrangIcon2 {
+  position: absolute;
+  top: 50.375rem;
+  left: 37.25rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 20.25rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang471Icon {
+  position: absolute;
+  top: 72.188rem;
+  left: 0.063rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 20.813rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang571Icon {
+  position: absolute;
+  top: 72.188rem;
+  left: 37.25rem;
+  border-radius: 12px;
+  width: 35.938rem;
+  height: 20.813rem;
+  object-fit: cover;
+}
+.sectionLoiHnhSnPhm {
+  position: absolute;
+  top: 618.5rem;
+  left: 0rem;
+  width: 90rem;
+  height: 137.188rem;
+  flex-shrink: 0;
+  text-align: justify;
+  color: #545454;
+}
+.bg {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  width: 90rem;
+  height: 137.188rem;
+}
+.watercolorIllustrationLandscIcon5 {
+  position: absolute;
+  top: 65.813rem;
+  left: 0rem;
+  width: 90rem;
+  height: 71.375rem;
+  object-fit: cover;
+}
+.loiHnhSnPhm {
+  position: absolute;
+  top: 3.5rem;
+  left: 23.25rem;
+  width: 42.25rem;
+  height: 7rem;
+  text-align: left;
+  color: #bc4623;
+}
+.aDngLoi {
+  position: absolute;
+  top: 5.813rem;
+  left: 11.688rem;
+  letter-spacing: 0.03em;
+  font-weight: 600;
+}
+.loiHnhSn {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  font-size: 3.75rem;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  background: linear-gradient(180deg, #851906, #bc4623 51.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42.25rem;
+  height: 4.563rem;
+}
+.loiHnhSnPhmChild {
+  position: absolute;
+  top: 5.063rem;
+  left: 14.5rem;
+  max-height: 100%;
+  width: 13.3rem;
+}
+.image4 {
+  position: absolute;
+  top: 21.375rem;
+  left: 8.438rem;
+  width: 73.125rem;
+  height: 26.938rem;
+}
+.laTienVillaNhaTrang71Icon {
+  position: absolute;
+  top: 13.688rem;
+  left: 49.75rem;
+  border-radius: 12px;
+  width: 23.375rem;
+  height: 13.25rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang161Icon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 23.375rem;
+  height: 13.188rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang58Icon {
+  position: absolute;
+  top: 0rem;
+  left: 24.875rem;
+  border-radius: 12px;
+  width: 23.375rem;
+  height: 13.188rem;
+  object-fit: cover;
+}
+.layer11 {
+  position: absolute;
+  top: 13.688rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 23.375rem;
+  height: 13.125rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang281Icon {
+  position: absolute;
+  top: 0rem;
+  left: 49.75rem;
+  border-radius: 12px;
+  width: 23.375rem;
+  height: 13.125rem;
+  object-fit: cover;
+}
+.laTienVilla1Icon {
+  position: absolute;
+  top: 13.688rem;
+  left: 24.875rem;
+  border-radius: 12px;
+  width: 23.375rem;
+  height: 13.188rem;
+  object-fit: cover;
+}
+.tiLaTinContainer {
+  position: absolute;
+  top: 12rem;
+  left: 8.438rem;
+  display: flex;
+  align-items: center;
+  width: 73.125rem;
+}
+.muThitK {
+  font-weight: 600;
+  color: #851906;
+}
+.laTienVillaNhaTrang561Icon {
+  position: absolute;
+  top: 56.375rem;
+  left: 8.438rem;
+  border-radius: 80px 16px 80px 16px;
+  width: 42.125rem;
+  height: 23.688rem;
+  object-fit: cover;
+}
+.conceptLostInNatureContainer {
+  position: absolute;
+  top: 64.125rem;
+  left: 52.813rem;
+  display: flex;
+  align-items: center;
+  width: 28.75rem;
+}
+.laTinVilla2 {
+  position: absolute;
+  top: 61.125rem;
+  left: 52.813rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #851906;
+}
+.laTinVilla3 {
+  position: absolute;
+  top: 50.563rem;
+  left: 8.438rem;
+  letter-spacing: 0.03em;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  width: 73.125rem;
+}
+.linHCTVnNgay2 {
+  position: absolute;
+  top: calc(50% + 71.5px);
+  left: calc(50% + 125px);
+  border-radius: 10px;
+  background: linear-gradient(90deg, #bc4623, #703524);
+  width: 20.5rem;
+  height: 2.313rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  box-sizing: border-box;
+  gap: 0.625rem;
+  text-align: left;
+  color: #fff;
+}
+.image1 {
+  position: absolute;
+  top: 82.313rem;
+  left: 8.438rem;
+  width: 73.125rem;
+  height: 54.875rem;
+}
+.matBangLaTienVilla131Icon {
+  position: absolute;
+  top: 0.063rem;
+  left: 49.438rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 26.625rem;
+  object-fit: cover;
+}
+.matBangLaTienVilla121Icon {
+  position: absolute;
+  top: 0rem;
+  left: 24.75rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 26.688rem;
+  object-fit: cover;
+}
+.matBangLaTienVilla13Icon {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 23.75rem;
+  height: 26.688rem;
+  object-fit: cover;
+}
+.matBangLaTienVilla21Icon {
+  position: absolute;
+  top: 28.188rem;
+  left: 24.75rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 26.688rem;
+  object-fit: cover;
+}
+.matBangLaTienVilla151Icon {
+  position: absolute;
+  top: 28.188rem;
+  left: 49.438rem;
+  border-radius: 12px;
+  width: 23.688rem;
+  height: 26.563rem;
+  object-fit: cover;
+}
+.matBangLaTienVilla141Icon {
+  position: absolute;
+  top: 28.188rem;
+  left: 0rem;
+  border-radius: 12px;
+  width: 23.75rem;
+  height: 26.688rem;
+  object-fit: cover;
+}
+.sectionChnhSchBnHng {
+  position: absolute;
+  top: 756.688rem;
+  left: 0rem;
+  width: 90rem;
+  height: 169rem;
+  flex-shrink: 0;
+  font-size: 3.75rem;
+  color: #491a10;
+}
+.watercolorIllustrationLandscIcon6 {
+  position: absolute;
+  top: 95.563rem;
+  left: 0rem;
+  width: 90rem;
+  height: 73.438rem;
+  object-fit: cover;
+}
+.freepik276815102Icon {
+  position: absolute;
+  top: 46.563rem;
+  left: 0rem;
+  width: 89.938rem;
+  height: 49.188rem;
+  object-fit: contain;
+}
+.pattern2Icon2 {
+  position: absolute;
+  top: calc(50% - 1253px);
+  left: 0rem;
+  width: 90rem;
+  height: 40.375rem;
+  object-fit: cover;
+}
+.chinhSachLaTienVilla51Icon {
+  position: absolute;
+  top: 11.063rem;
+  left: 8.438rem;
+  border-radius: 80px 80px 0px 0px;
+  width: 73.125rem;
+  height: 41.125rem;
+  object-fit: cover;
+}
+.chnhSchBn {
+  position: absolute;
+  top: 0rem;
+  left: 20.813rem;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  background: linear-gradient(180deg, #851906, #bc4623 51.57%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  white-space: pre-wrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47.875rem;
+  height: 5.188rem;
+}
+.chinhSachLaTienVilla181Icon {
+  position: absolute;
+  top: 50.688rem;
+  left: 45.5rem;
+  border-radius: 12px;
+  width: 36.063rem;
+  height: 20.25rem;
+  object-fit: cover;
+}
+.chinhSachLaTienVilla111Icon {
+  position: absolute;
+  top: 50.688rem;
+  left: 8.438rem;
+  border-radius: 12px;
+  width: 36.063rem;
+  height: 20.25rem;
+  object-fit: cover;
+}
+.chinhSachLaTienVilla19Icon {
+  position: absolute;
+  top: 72rem;
+  left: 8.438rem;
+  border-radius: 12px;
+  width: 36.063rem;
+  height: 20.25rem;
+  object-fit: cover;
+}
+.cQuyn {
+  position: absolute;
+  top: calc(50% - 98px);
+  left: calc(50% + 28px);
+  width: 33.75rem;
+  height: 7.5rem;
+  font-size: 2.5rem;
+}
+.cQuynDnhContainer {
+  position: absolute;
+  top: calc(50% - 60px);
+  left: calc(50% - 270px);
+  font-weight: 600;
+}
+.span7 {
+  color: #000;
+}
+.khchHngTin {
+  color: #bc4623;
+}
+.cQuynChild {
+  position: absolute;
+  top: 7.5rem;
+  left: 10.25rem;
+  max-height: 100%;
+  width: 13.3rem;
+}
+.matBangLaTienVilla31Icon {
+  position: absolute;
+  top: 95.563rem;
+  left: 0rem;
+  width: 90rem;
+  height: 50.625rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang241Icon {
+  position: absolute;
+  top: 147.188rem;
+  left: 45.438rem;
+  border-radius: 12px;
+  width: 36.125rem;
+  height: 20.313rem;
+  object-fit: cover;
+}
+.laTienVillaNhaTrang61Icon {
+  position: absolute;
+  top: 147.188rem;
+  left: 8.438rem;
+  border-radius: 12px;
+  width: 36.125rem;
+  height: 20.313rem;
+  object-fit: cover;
+}

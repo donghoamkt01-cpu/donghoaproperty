@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary-50: #b25f12;
+  --color-primary-100: #b25f12;
+  --color-primary-200: #b25f12;
+  --color-primary-300: #b25f12;
+  --color-primary-400: #b25f12;
+  --color-primary-500: #b25f12;
+  --color-primary-600: #b25f12;
+  --color-primary-700: #b25f12;
+  --color-primary-800: #b25f12;
+  --color-primary-900: #b25f12;
+  --color-primary-950: #b25f12;
+
+  --color-secondary-50: #091135;
+  --color-secondary-100: #07052b;
+  --color-secondary-200: #07052b;
+  --color-secondary-300: #07052b;
+  --color-secondary-400: #07052b;
+  --color-secondary-500: #07052b;
+  --color-secondary-600: #07052b;
+  --color-secondary-700: #07052b;
+  --color-secondary-800: #07052b;
+  --color-secondary-900: #07052b;
+  --color-secondary-950: #07052b;
+  /* --color-border: #0a050126; */
+  /* --color-primary-500: #0a0501; */
+
+  --font-sans: var(--font-geist-sans);
+  --font-bebas-neue: var(--font-bebas-neue);
+
+  --font-mono: var(--font-geist-mono);
+  --radius-md: 16px;
+  --radius-lg: 16px;
+  --text-heading: 48px;
+  --text-icon-sm: 24px;
+  --text-icon-md: 32px;
+  --text-icon-lg: 48px;
+
+  --font-poppins: var(--font-inter);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+:root {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-inter);
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+.hide-scroll {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.swiper-pagination-bullet {
+  margin: 0 !important;
+  background: #0a0501;
+  opacity: 0.2;
+}
+
+.swiper-pagination-bullet-active {
+  background: #0a0501 !important;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE + Edge */
+  scrollbar-width: none; /* Firefox */
+}
+/* globals.css */
+@layer components {
+  /* Hiệu ứng container: overlay + ẩn nội dung */
+  .effect-reveal-item {
+    @apply relative overflow-hidden;
+  }
+
+  /* Ảnh nền zoom */
+  .effect-reveal-img {
+    @apply absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110;
+  }
+
+  /* Lớp phủ tối dần khi hover */
+  .effect-reveal-overlay {
+    @apply absolute inset-0 bg-[#0A0B10]/80 transition-colors duration-500 group-hover:bg-[#0A0B10]/60;
+  }
+
+  /* Animation mở rộng nội dung bằng Grid */
+  .effect-reveal-content {
+    @apply grid transition-all duration-500 ease-in-out opacity-0;
+    grid-template-rows: 0fr;
+  }
+
+  /* Điều kiện hiển thị: Desktop hover mới hiện, Mobile luôn hiện */
+  @media (hover: hover) {
+    .group:hover .effect-reveal-content {
+      grid-template-rows: 1fr;
+      @apply opacity-100 mt-4;
+    }
+  }
+
+  @media (max-width: 1023px) {
+    .effect-reveal-content {
+      grid-template-rows: 1fr;
+      @apply opacity-100 mt-2;
+    }
+  }
+
+  .effect-reveal-inner {
+    @apply overflow-hidden;
+  }
+  /* Container dự án */
+  .project-card-container {
+    @apply relative overflow-hidden bg-[#0A0B10];
+  }
+
+  /* Ảnh dự án */
+  .project-card-img {
+    @apply w-full h-full object-cover transition-transform duration-700;
+  }
+  .project-card-container:hover .project-card-img {
+    @apply scale-110;
+  }
+
+  /* Nội dung chi tiết (Area, Investment, Button) */
+  .project-card-details {
+    @apply grid transition-all duration-500 ease-in-out opacity-0;
+    grid-template-rows: 0fr;
+  }
+
+  /* Desktop: Hover mới hiện chi tiết */
+  @media (hover: hover) {
+    .project-card-container:hover .project-card-details {
+      grid-template-rows: 1fr;
+      @apply opacity-100 mt-4;
+    }
+  }
+
+  /* Mobile: Luôn hiện chi tiết để user dễ xem */
+  @media (max-width: 1023px) {
+    .project-card-details {
+      grid-template-rows: 1fr;
+      @apply opacity-100 mt-3;
+    }
+  }
+}
